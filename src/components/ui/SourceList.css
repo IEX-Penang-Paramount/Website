@@ -1,0 +1,37 @@
+/* References under a map description or a glossary term: quieter than the text
+   they support. */
+
+.source-list {
+  margin-top: var(--space-5);
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--color-rule);
+  font-size: var(--text-sm);
+  line-height: var(--leading-normal);
+  color: var(--color-ink-muted);
+}
+
+.source-list__label {
+  margin: 0 0 var(--space-2);
+  font-size: inherit;
+  font-weight: 600;
+}
+
+.source-list__items {
+  margin: 0;
+  padding-left: var(--space-4);
+}
+
+.source-list__items li + li {
+  margin-top: var(--space-1);
+}
+
+.source-list__items a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  overflow-wrap: anywhere;
+}
+
+.source-list__items a:hover {
+  color: var(--color-ink);
+}

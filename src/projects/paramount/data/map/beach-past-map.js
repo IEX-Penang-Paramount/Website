@@ -1,16 +1,19 @@
+import { SOURCES } from "../sources.js";
+
 const beachPast = {
   id: "beach-past",
   type: "pin",
   period: "past",
-  name: "How was the beach like in the past?",
+  name: "The beach in the past",
   lat: 5.4266413,
   lng: 100.3261047,
   shortDescription:
-    "1. There used to be mangrooves in this area but no longer now because " +
-    "of deforestation 2. There used to be groups of Japanese migrant " +
-    "workers in factories patroning the ocean green restaurant around this " +
-    "area for leisure 3. People used to fly kites around the beach for " +
-    "leisure(TBC)",
+    "In the 1980s this was an open beach of sand and mud. Students came to " +
+    "swim, play football and volleyball, and play hide-and-seek among the " +
+    "ketapang (Indian almond) trees, whose fruit they ate. Families camped " +
+    "at weekends. Japanese workers from the island's factories visited too. " +
+    "Fishermen also remember mangroves nearby that have since been cleared.",
+  sources: [SOURCES.bayanLepasZone, SOURCES.mangrovesCleared],
 };
 
 export default beachPast;

@@ -9,7 +9,7 @@ export default {
   basePath: "/sungai-batu",
   kicker: "Southern Penang · fishing practices",
   summary:
-    "Documenting the fishing practices of the Sungai Batu fishing community amidst the Penang South Islands reclamation.",
+    "Documenting the fishing practices of the Sungai Batu fishing community amidst the Penang South Islands reclamation, now known as Silicon Island.",
 
   glossary: {
     blurb: "The fishermen's words for their catch, trade, community and values.",

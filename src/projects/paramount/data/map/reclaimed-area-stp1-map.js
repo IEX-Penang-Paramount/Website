@@ -1,14 +1,19 @@
+import { SOURCES } from "../sources.js";
+
 const reclaimedAreaStp1 = {
   id: "reclaimed-area-stp1",
   type: "area",
   period: "past",
-  name: "Reclaimed area by STP 1",
+  name: "Seri Tanjung Pinang, Phase 1",
   lat: 5.4542047,
   lng: 100.3104996,
   shortDescription:
-    "STP 1 started early in the 1990s and the reclamation of which(with the " +
-    "purpose of building high-end residential areas) affected the welfare " +
-    "of the fishing community",
+    "The first phase of Seri Tanjung Pinang reclaimed 240 acres off Tanjung " +
+    "Tokong, mainly for housing. It was first proposed in the 1980s, work " +
+    "began in the 1990s, and reclamation was finished in 2005. One fisherman " +
+    "remembers the sea before it as clean enough to swim in, with mangroves " +
+    "growing nearby.",
+  sources: [SOURCES.stpHistory, SOURCES.stpFaq],
   coordinates: [
     [5.4614466, 100.3141205],
     [5.4618097, 100.308284],

@@ -8,8 +8,7 @@ const fishingSpot1 = {
   category: "fishing-spot",
   color: "#558b2f",
   shortDescription:
-    "A fishing spot the fishermen brought us out to in January 2024. " +
-    "Fishing location.",
+    "A fishing spot the fishermen brought us out to in January 2024.",
 };
 
 export default fishingSpot1;

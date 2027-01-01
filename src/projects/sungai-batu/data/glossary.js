@@ -183,7 +183,7 @@ export const glossaryData = [
     sDescription:
       "The Sungai Batu fishing unit receives consistent support from MyFundAction, a non-governmental organisation (NGO) based in Shah Alam, the state capital of Selangor, Malaysia. It supplies the fishermen with food boxes containing basic necessities and dry rations such as rice, sugar, salt, flour, cooking oil, and condiments like tomato and chili sauce.",
     example:
-      "The Sungai Batu fishing unit receives additional support from the Penang Island Fishing Association (Persatuan Nelayan Pulau Pinang) and the elected DAP representative of Bayan Lepas, Azrul Mahathir Aziz PH through regular donations of bottled mineral water.\n\nThis supply of food boxes and bottled water are unique to Sungai Batu; no other fishing village has them.",
+      "The Sungai Batu fishing unit receives additional support from the Penang Island Fishing Association (Persatuan Nelayan Pulau Pinang) and the Amanah (Pakatan Harapan) assemblyman for Bayan Lepas, Azrul Mahathir Aziz, through regular donations of bottled mineral water.\n\nThis supply of food boxes and bottled water are unique to Sungai Batu; no other fishing village has them.",
   },
   {
     id: "w18",
@@ -194,7 +194,7 @@ export const glossaryData = [
     sDescription:
       "When the fishermen talk about the tsunami, they are usually alluding to the Boxing Day Tsunami which struck Penang on 26th December 2004.",
     example:
-      "According to the fishermen, this tsunami was a rare event, occuring once every eighty years, and powerful enough to capsize all the boats from Sungai Batu to Teluk Kumbar. Fortunately, many of the fishermen lived to tell their own tale.",
+      "According to the fishermen, this tsunami was a rare event, occurring once every eighty years, and powerful enough to capsize all the boats from Sungai Batu to Teluk Kumbar. Fortunately, many of the fishermen lived to tell their own tale.",
   },
   {
     id: "w19",
@@ -203,7 +203,7 @@ export const glossaryData = [
       "The land reclamation project to develop the artificial Penang South Islands (PSI).",
     type: 3,
     sDescription:
-      "The ongoing land reclamation project to develop the artificial Penang South Islands (PSI) is presented as a necessity for the state's long-term economic development and transformation. At the same time, it is also contested as a threat to the traditional fishing practices and livelihoods of Penang's fishermen.",
+      "The ongoing land reclamation project to develop the artificial Penang South Islands (PSI) is presented as a necessity for the state's long-term economic development and transformation. At the same time, it is also contested as a threat to the traditional fishing practices and livelihoods of Penang's fishermen. The plan was later cut from three islands to one, now called Silicon Island.",
     example:
       "The Sungai Batu fishermen have expressed that the reduction of water quality caused by adding materials (rocks, soil, sand etc.) to the breeding ground of shrimps and crabs closer to shore has led to a chain reaction of impacts:\n(1) The quantity of catch, especially shrimps and crabs, has fallen.\n(2) Along with (1), the diminishing size and quantity of fishing spots have forced the fishermen to travel further out to sea.\n(3) The further the fishermen venture out to sea, the greater the financial and physical strain as they would need to replenish more fuel and maintain their boats more frequently.\n(4) Even their nets are dirtied and damaged faster, adding to the burden of needing to maintain the nets more frequently and thoroughly.\n(5) Older fishermen who travel alone face the additional struggle of controlling their boats whilst exposed to stronger winds and tides further away from shore.",
   },

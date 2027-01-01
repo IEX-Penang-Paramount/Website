@@ -1,13 +1,26 @@
+import { SOURCES } from "../sources.js";
+
 const reclaimedAreaGurneyPark = {
   id: "reclaimed-area-gurney-park",
   type: "area",
   period: "present",
-  name: "Reclaimed area by Gurney park(STP2 Phase 1)",
+  name: "Gurney Bay",
   lat: 5.4376672,
   lng: 100.3144224,
   shortDescription:
-    "A public park that was built to mitigate the erosion on sea shores " +
-    "caused by the tsunami in the past",
+    "Gurney Drive lost its beach to erosion, and mud later built up along " +
+    "the shore. The cause of the mud is debated: a state study is reported " +
+    "to have pointed to reclamation at Tanjung Tokong, while a consultant " +
+    "for the developer pointed to the 2004 tsunami. In 2016 the developer of " +
+    "Seri Tanjung Pinang began reclaiming land here under an agreement with " +
+    "the state, which turned part of it into a public park. The first phase " +
+    "opened in February 2024.",
+  sources: [
+    SOURCES.gurneyDrive,
+    SOURCES.gurneySiltation,
+    SOURCES.gurneyBay,
+    SOURCES.gurneyBayOpening,
+  ],
   coordinates: [
     [5.4405039, 100.3087395],
     [5.4297805, 100.3209274],

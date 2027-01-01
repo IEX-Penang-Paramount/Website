@@ -1,3 +1,4 @@
+import SourceList from "../components/ui/SourceList.jsx";
 import "./LocationPanel.css";
 
 function LocationPanel({ item, onClose, onNavigate }) {
@@ -40,6 +41,8 @@ function LocationPanel({ item, onClose, onNavigate }) {
           Explore locations &rarr;
         </button>
       )}
+
+      <SourceList sources={item.getSources()} />
     </aside>
   );
 }

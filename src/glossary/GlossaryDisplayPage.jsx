@@ -1,4 +1,5 @@
 import { Link, useParams } from "react-router-dom";
+import SourceList from "../components/ui/SourceList.jsx";
 import { useProject } from "../projects/ProjectContext.js";
 import "./GlossaryDisplayPage.css";
 
@@ -34,6 +35,7 @@ export default function GlossaryDisplayPage() {
           {word.imagePath && <figure className="glossary-detail__photo"><img src={word.imagePath} alt={word.imageAlt || word.name} />{word.imageCaption && <figcaption>{word.imageCaption}</figcaption>}</figure>}
           <section aria-labelledby="detail-about"><h2 id="detail-about">The meaning behind the word</h2><p>{word.sDescription}</p></section>
           {word.example && <section className="glossary-detail__context" aria-labelledby="detail-context"><h2 id="detail-context">In context</h2><p>{word.example}</p></section>}
+          <SourceList sources={word.sources} />
         </div>
       </div>
       <nav className="glossary-detail__next" aria-label="Continue exploring glossary"><div className="container"><span>Keep exploring</span>{next ? <Link to={project.pathTo(glossary.getPath(), next.id)}>{next.name} <span aria-hidden="true">↗</span></Link> : <Link to={backPath}>All glossary entries <span aria-hidden="true">↗</span></Link>}</div></nav>

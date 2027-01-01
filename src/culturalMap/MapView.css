@@ -55,6 +55,11 @@
   border-radius: var(--radius);
   padding: 3px 9px;
   box-shadow: 0 2px 8px rgba(27, 45, 48, 0.14);
+  /* Leaflet keeps labels on one line; long place names would leave the map. */
+  width: max-content;
+  max-width: 220px;
+  white-space: normal;
+  text-align: center;
 }
 
 .cultural-map .leaflet-tooltip-top::before {

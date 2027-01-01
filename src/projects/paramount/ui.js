@@ -8,27 +8,27 @@ export default {
   basePath: "/paramount",
   kicker: "Penang · oral history",
   summary:
-    "Project Paramount documents the places, practices, and oral histories of a coastal fishing community.",
+    "Project Paramount records the places, working knowledge and memories of a small fishing community on George Town's north shore.",
 
   glossary: {
-    blurb: "Local terms for tide, weather and luck.",
+    blurb: "The words fishermen use for tide, luck, work and community.",
     groupNoun: "kinds of knowing",
     header: {
-      lead: "Not names for boats or gear. These are the words the men use for time, weather and chance — and the sense each one carries.",
+      lead: "Words from our conversations with Paramount's fishermen, grouped by what they describe: time and tide, luck, the sea, fishing work, community and feeling.",
     },
   },
 
   map: {
-    blurb: "The shore against the coastline it belongs to.",
+    blurb: "Where the fishermen work, and how the shore has changed.",
     groupNoun: "Stretches of coast",
     header: {
-      lead: "George Town's older places sit along this shore — clan jetties, temples, merchant houses. Paramount is a little way up the coast. They are grouped here by the stretch of water they belong to.",
+      lead: "The shore at Paramount, seen through the people who fish from it: where they work, what has been built around them, and what the seafront used to be.",
     },
   },
 
   stories: {
     blurb: "Recorded accounts, kept close to the telling.",
-    recorded: "2025",
+    recorded: "2025–2026",
     header: {
       lead: "Accounts kept close to the way they were told. Each recording notes who spoke, when it was made, and which places and terms it touches.",
     },

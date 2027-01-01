@@ -1,3 +1,4 @@
+import { SOURCES } from "../sources.js";
 import reclaimedAreaStp2 from "./reclaimed-area-stp2-map.js";
 import reclaimedAreaStp1 from "./reclaimed-area-stp1-map.js";
 import reclaimedAreaGurneyPark from "./reclaimed-area-gurney-park-map.js";
@@ -8,12 +9,18 @@ const landReclamationEfforts = {
   id: "land-reclamation-efforts",
   type: "pin",
   period: "",
-  name: "Land reclamation efforts",
+  name: "Land reclamation",
   // The centre of the reclamation works. The future sand-drilling point sits
   // some way south of the rest, so it is left out of this centre.
   lat: 5.4459359,
   lng: 100.3209743,
-  shortDescription: "The land reclamations in Penang have allegedly affected the marine ecosystem drastically. Even though efforts have started in the past, the recent works have become more intensive and aggresive. The area of reclamation has signiifcantly expanded while the methods, especially the increase in the number of sand drilling operations, have become more destructive to the surronding marine environment.",
+  shortDescription:
+    "Land off this stretch of coast has been reclaimed in stages since the " +
+    "1990s, adding homes and a seafront park. Fishermen here say the works " +
+    "have also muddied the water and slowed the currents they depend on. " +
+    "Many still see development as unavoidable, as the city grows and people " +
+    "need homes. Explore the sites to see how the coastline has changed.",
+  sources: [SOURCES.stpHistory, SOURCES.stpFaq],
   // Areas first, largest to smallest: later areas are drawn on top, so
   // smaller overlapping areas stay clickable.
   children: [

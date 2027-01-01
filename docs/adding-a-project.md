@@ -25,6 +25,7 @@ src/
         ├── ui.js           UI config: how the project presents itself
         └── data/           data config: the content
             ├── glossary.js         { categories, entries }
+            ├── sources.js          SOURCES — external references (optional)
             ├── map/index.js        { center, zoom, categories, roots }
             └── stories/            StoryData.js, Content/, Images/
 ```
@@ -83,4 +84,4 @@ Routes, nav tabs and its card on the routing page follow from that.
 
 - Stories: [adding-articles.md](adding-articles.md)
 - Map: [cultural-map.md](cultural-map.md)
-- Glossary: add entries to `data/glossary.js`; each entry's `type` must match a category's `type`.
+- Glossary: add entries to `data/glossary.js`; each entry's `type` must match a category's `type`. An entry may list external references in `sources` (see [Cite an external source](cultural-map.md#cite-an-external-source)).

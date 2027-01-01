@@ -1,3 +1,4 @@
+import { SOURCES } from "../sources.js";
 import fishingUnitPerimeterPresent from "./fishing-unit-perimeter-present-map.js";
 import fishingUnitPresent from "./fishing-unit-present-map.js";
 import fishingUnitPast from "./fishing-unit-past-map.js";
@@ -9,10 +10,17 @@ const theCommunity = {
   id: "the-community",
   type: "pin",
   period: "",
-  name: "The community",
+  name: "The Paramount fishing community",
   lat: 5.4266401,
   lng: 100.3263571,
-  shortDescription: "The paramount fishing unit in Penang was formed as early as decades ago. It was established by people with common interests in fishing. The community members were from diverse backgrounds, with Chinese and Indian ethnicities being the most prominent. The fishing unit, while being small in size, has sustained fishing activities across at least two generations of fishermen, whether amateur or professional.",
+  shortDescription:
+    "Paramount is a small fishing base on George Town's north shore. A 2024 " +
+    "Bernama report dates it to 1946. One fisherman who came around 1970 " +
+    "remembers only boats, trees and open beach. Just over 20 licensed " +
+    "fishermen work from here today, from Chinese, Indian and Malay " +
+    "families. Some learned from their fathers, while others took it up as a " +
+    "hobby and went full-time after retiring.",
+  sources: [SOURCES.boatConvoy],
   // The perimeter first: it is drawn under the pins that stand inside it.
   children: [
     fishingUnitPerimeterPresent,

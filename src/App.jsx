@@ -14,7 +14,7 @@ import "./App.css";
 
 const PHOTOS = {
   boat: "paramount-photos/outSea_expanded.jpg", // the boat-POV hero, panned through act 1
-  protected: "paramount-photos/protected.jpg", // the gazetted building on slide 4
+  protected: "paramount-photos/protected.jpg", // the older house on slide 4
 };
 
 const NOTE = {
@@ -37,7 +37,8 @@ const BEAT = {
 const RECORDING = {
   label: "Interview excerpts · Paramount",
   language: "Spoken in Chinese 中文",
-  attribution: "— 梁明德 · interview notes · English translated",
+  attribution: "— Mr. Liang 梁先生 · interview notes · English translated",
+  audioNote: "Transcript only. Audio to come.",
   duration: 24,
   transcript: [
     {
@@ -52,8 +53,8 @@ const RECORDING = {
     },
     {
       t: 16,
-      zh: "这些靠经验和运气。涨潮退潮，顺其自然",
-      en: "It takes experience and luck. The tide rises and falls; you go with its flow.",
+      zh: "这些靠经验。每天的作业、涨潮退潮。",
+      en: "That takes experience: the daily work, the tide rising and falling.",
     },
   ],
 };
@@ -63,8 +64,8 @@ const LINE = {
   title: "Another kind of heritage",
   lines: [
     {
-      zh: "乔治市的遗产大多是看得见的：老房子、庙宇、招牌。几百米外就有一栋，挂着「受保护地段」。",
-      en: "George Town's heritage is mostly things you can see: old houses, temples, painted signs. One of them stands a few hundred metres inland, marked “Protected Place”.",
+      zh: "乔治市是世界文化遗产，最为人熟知的是看得见的部分：老房子、庙宇、招牌。沿着这片海岸，还留着几栋旧日的海边大宅。",
+      en: "George Town is a World Heritage Site, best known for what you can see: old houses, temples, painted signs. Along this shore, a few of the old seafront houses still stand.",
     },
     {
       zh: "Paramount 这边的遗产是一套知识：怎么读潮水，怎么看天。没有牌子，所以我们把它写下来。",
@@ -74,19 +75,14 @@ const LINE = {
 };
 
 const GATEWAY = [
-  { to: "/paramount/cultural-map", k: "Where it sits", t: "Cultural Map", d: "The shore against the coastline it belongs to." },
-  { to: "/paramount/glossary", k: "How they read it", t: "Glossary", d: "Local terms for tide, weather and luck." },
+  { to: "/paramount/cultural-map", k: "Where it sits", t: "Cultural Map", d: "Where the fishermen work, and how the shore has changed." },
+  { to: "/paramount/glossary", k: "How they read it", t: "Glossary", d: "The words fishermen use for tide, luck, work and community." },
   { to: "/paramount/story", k: "In their words", t: "Stories", d: "Recorded accounts, kept close to the telling." },
 ];
 
 const DOTS = ["The shore", "The horizon", "The recording", "Another kind of heritage", "The record"];
-const TIDES = [
-  "16:40 · 退潮 −0.4m",
-  "17:04 · 退潮 −0.7m",
-  "17:28 · 退潮 −0.9m",
-  "17:42 · 退潮 −1.0m",
-  "17:55 · 退潮 −1.1m",
-];
+const TIDE = "退潮 · falling tide";
+const COORDINATES = "5°26′N 100°20′E";
 
 function App() {
   const deckRef = useRef(null);
@@ -102,7 +98,6 @@ function App() {
   const beatRef = useRef(null);
   const listeningRef = useRef(null);
   const cardRef = useRef(null);
-  const tideRef = useRef(null);
   const horizonRef = useRef(null);
 
   const waveRef = useRef(null);
@@ -427,7 +422,6 @@ function App() {
       if (dot !== currentDot) {
         currentDot = dot;
         setActive(dot);
-        if (tideRef.current) tideRef.current.textContent = TIDES[dot];
         deck.classList.toggle("is-paper", dot === 3);
         if (dot === 3) heritageRef.current?.classList.add("is-active");
         if (dot === 4) recordRef.current?.classList.add("is-active");
@@ -536,6 +530,7 @@ function App() {
 
   return (
     <div className="landing" ref={deckRef} style={rootStyle}>
+      <title>Project Paramount</title>
       <audio ref={audioRef} src={`${base}paramount-audio/shore.m4a`} loop preload="none" />
       <header className="pm-chapter-nav">
         <Link to={ALL_PROJECTS}>Penang Coastal Histories</Link>
@@ -553,12 +548,10 @@ function App() {
         </div>
         <div className="pm-bl pm-mono">
           tide
-          <span className="pm-big" ref={tideRef}>
-            16:40 · 退潮 −0.4m
-          </span>
+          <span className="pm-big">{TIDE}</span>
         </div>
         <div className="pm-br pm-mono">
-          5°28′N 100°17′E<span className="pm-big">Penang</span>
+          {COORDINATES}<span className="pm-big">Penang</span>
         </div>
       </div>
 
@@ -652,7 +645,7 @@ function App() {
                   </div>
                 </div>
               </div>
-              <p className="pm-vh">Simulated playback — no audio yet. The transcript is the content.</p>
+              <p className="pm-audio-note">{RECORDING.audioNote}</p>
               <div className="pm-tr" ref={transcriptRef}>
                 {RECORDING.transcript.map((l, i) => (
                   <div className="pm-line" key={i} data-t={l.t}>
@@ -674,7 +667,7 @@ function App() {
         <div
           className="pm-bg pm-bg--protected"
           role="img"
-          aria-label="A gazetted heritage building a few hundred metres inland, marked 'Protected Place'"
+          aria-label="An older house with newer office buildings behind it"
         />
         <div className="pm-slide__in pm-slide__in--paper">
           <p className="pm-k">{LINE.kicker}</p>
@@ -711,8 +704,8 @@ function App() {
           <div className="pm-foot">
             <Link to={ALL_PROJECTS}>← Both projects</Link>
             <span>Project Paramount · oral history</span>
-            <span>recorded 2025-2026</span>
-            <span>In partnership with JEDI</span>
+            <span>recorded 2025–2026</span>
+            <span>In partnership with Jaringan Ekologi dan Iklim (JEDI)</span>
           </div>
         </div>
       </section>

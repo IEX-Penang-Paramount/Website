@@ -16,6 +16,7 @@ export class MapObject {
   #category;
   #shortDescription;
   #address;
+  #sources;
   #children;
 
   constructor(json, context = {}) {
@@ -30,6 +31,7 @@ export class MapObject {
     this.#color = json.color || this.#category?.color;
     this.#shortDescription = json.shortDescription;
     this.#address = json.address;
+    this.#sources = Object.freeze([...(json.sources || [])]);
     this.#children = Object.freeze(
       (json.children || []).map((child) => createMapObject(child, context))
     );
@@ -73,6 +75,10 @@ export class MapObject {
 
   getAddress() {
     return this.#address;
+  }
+
+  getSources() {
+    return this.#sources;
   }
 
   getChildren() {

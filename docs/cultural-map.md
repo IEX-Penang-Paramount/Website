@@ -65,7 +65,7 @@ Read the data through these methods, never as properties (`item.name` is always 
 
 | Class | Methods |
 |---|---|
-| `MapObject` (base) | `getId` · `getType` · `getPeriod` · `getName` · `getNameZh` · `getLat` · `getLng` · `getCategoryLabel` · `getShortDescription` · `getAddress` · `getChildren` · `isLeaf` · `getColor` |
+| `MapObject` (base) | `getId` · `getType` · `getPeriod` · `getName` · `getNameZh` · `getLat` · `getLng` · `getCategoryLabel` · `getShortDescription` · `getAddress` · `getSources` · `getChildren` · `isLeaf` · `getColor` |
 | `MapPin` | the above |
 | `MapArea` | the above plus `getCoordinates` |
 
@@ -138,6 +138,7 @@ const myPin = {
   category: "religious",      // Category key (see categories.js) — optional
   shortDescription: "...",    // Description shown in the side panel
   address: "Pengkalan Weld",  // Street address — optional, leaf pins only
+  sources: [SOURCES.mazu],    // External references — optional (see below)
 };
 
 export default myPin;
@@ -186,6 +187,7 @@ An area still needs `lat`/`lng`: that is the point the map flies to when the are
 | `shortDescription` | string | Yes | All | Description text shown in the side panel |
 | `category` | string | No | Pins | Key into `CATEGORIES` (e.g. `"clan-house"`). Sets the badge label and colour in the panel |
 | `address` | string | No | Leaf pins | Street address, shown in panel metadata |
+| `sources` | `[{title, url}, ...]` | No | All | External references, listed under the description in the panel |
 | `color` | string | No | All | Custom colour (CSS value). Overrides the category colour |
 | `coordinates` | `[[lat,lng],...]` | Areas only | Areas | Polygon boundary vertices. Connected in order, auto-closes |
 | `children` | `[data, ...]` | No | Super-items | Child **data objects**, imported from their files. Presence makes this a super-item |
@@ -281,6 +283,26 @@ Set the `color` field on the item's data file. This overrides any category colou
 color: "#e63946",           // Hex
 color: "var(--color-teal)", // CSS variable
 ```
+
+### Cite an external source
+
+References are defined once per project in `src/projects/<project>/data/sources.js`, so a source used by several items (or by a glossary term) is written down in one place:
+
+```js
+export const SOURCES = {
+  mazu: { title: "Wikipedia: Mazu", url: "https://en.wikipedia.org/wiki/Mazu" },
+};
+```
+
+List them on the item, and the panel shows a "Sources" list under the description:
+
+```js
+import { SOURCES } from "../sources.js";
+// ...
+  sources: [SOURCES.mazu],
+```
+
+Glossary entries take the same `sources` field. An item without it shows no list. Cite only public pages here, not interview notes or the team's working documents.
 
 ### Move an item to a different group
 

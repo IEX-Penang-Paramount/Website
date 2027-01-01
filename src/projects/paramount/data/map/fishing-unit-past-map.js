@@ -2,14 +2,15 @@ const fishingUnitPast = {
   id: "fishing-unit-past",
   type: "pin",
   period: "past",
-  name: "The fishing unit(past)",
+  name: "The fishing unit in the past",
   lat: 5.4269796,
   lng: 100.3266255,
   shortDescription:
-    "The fishing unit before the tsunami(before 2004) was only an " +
-    "aggregation of ships resting by the shore. It was first established by " +
-    "a group of part-time fishermen who treated fishing as a hobby or a " +
-    "source of second income",
+    "Before there were shelters, fishermen left their boats on the sand and " +
+    "worked on the open beach under the sun. Many started for fun or for a " +
+    "second income, following a friend, a colleague or a father who already " +
+    "fished. One recalls that in the early days hardly anyone here fished " +
+    "full-time.",
 };
 
 export default fishingUnitPast;
